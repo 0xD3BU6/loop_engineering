@@ -625,3 +625,6 @@ Refs: [reports/2026-12-12](reports/2026-12-12) (generated)
 ## 2026-12-13 · MalwareBazaar IOC report · #analysis #ops
 What: Generated metadata-only MalwareBazaar report with 100 samples and 662 IOCs.
 Refs: [reports/2026-12-13](reports/2026-12-13) (generated)
+## 2026-12-14 · MalwareBazaar IOC report · #analysis #ops
+What: Generated metadata-only MalwareBazaar report with 100 samples and 657 IOCs.
+Refs: [reports/2026-12-14](reports/2026-12-14) (generated)
