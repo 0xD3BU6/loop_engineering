@@ -11,16 +11,16 @@ Read first:
 - `harness/README.md`
 - `harness/autonomous-commandcode-prompt.md`
 - `harness/generated/autonomous-state.json`
-- `reports/2026-12-23/malwarebazaar-report.md`
+- `reports/2026-12-24/malwarebazaar-report.md`
 
 Current state:
 
 - Domain: `malware-intel`
-- Iteration: `185`
-- Last report: `reports/2026-12-23`
+- Iteration: `186`
+- Last report: `reports/2026-12-24`
 - Last samples: `100`
-- Last IOCs: `669`
-- Last run: `2026-12-23T06:14:18Z`
+- Last IOCs: `672`
+- Last run: `2026-12-24T06:22:12Z`
 
 Loop:
 
