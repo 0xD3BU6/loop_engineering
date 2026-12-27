@@ -1,0 +1,1915 @@
+{
+  "id": "bundle--ef936252-b3a9-542f-ab0c-a6e0f4856995",
+  "objects": [
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "id": "identity--afc01a56-0f6e-5f5e-a6e9-fef111bd891f",
+      "identity_class": "organization",
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "loop-engineering",
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--e5da142d-ae42-56dd-8cf6-ff6557778d77",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 21e898a6a292b6121e5b3320ba7ebeb856b45b94ac8f697269f8a0dd3925a580",
+      "pattern": "[file:hashes.'SHA-256' = '21e898a6a292b6121e5b3320ba7ebeb856b45b94ac8f697269f8a0dd3925a580']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--f1968f09-ab93-549e-8217-aa3cad8256e2",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample ba88a78be68a2ea8fda1269e76dcf996ade5af926a0098021f592937bfcb79d3",
+      "pattern": "[file:hashes.'SHA-256' = 'ba88a78be68a2ea8fda1269e76dcf996ade5af926a0098021f592937bfcb79d3']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--4696eb44-57b5-5b30-84b0-7569f7e31c97",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 2b6bbf41412c32ddf81e861ff1f335f638626e057a1fcddbc18eb59bff0b7be9",
+      "pattern": "[file:hashes.'SHA-256' = '2b6bbf41412c32ddf81e861ff1f335f638626e057a1fcddbc18eb59bff0b7be9']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--9f9904d3-e2a1-559d-abe6-5a479a5be8bf",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 144c1de676b64f58c75642726e15a159329588a732e353cdf4868a02ddb1786a",
+      "pattern": "[file:hashes.'SHA-256' = '144c1de676b64f58c75642726e15a159329588a732e353cdf4868a02ddb1786a']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--8246ca2b-6d3c-51ea-9c0e-80c74965655d",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 7826440e1640dd004f4da0743b37a1173e4ce0d6ef6b373997c2aade86990412",
+      "pattern": "[file:hashes.'SHA-256' = '7826440e1640dd004f4da0743b37a1173e4ce0d6ef6b373997c2aade86990412']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--4cd8a4b9-192f-5413-b9ae-8356e103264e",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample ecde6201b11e88456c3e8fc4fe0796b91174d0d0433102799b26da92ab375f9f",
+      "pattern": "[file:hashes.'SHA-256' = 'ecde6201b11e88456c3e8fc4fe0796b91174d0d0433102799b26da92ab375f9f']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Hajime.",
+      "id": "indicator--47e4c69c-f415-5ed4-987f-92f86fb64583",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "hajime"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 0a70f7d0923b7fd1dfe0cbd261e7382812c5ae494a285b2f0b64caba67ea01a6",
+      "pattern": "[file:hashes.'SHA-256' = '0a70f7d0923b7fd1dfe0cbd261e7382812c5ae494a285b2f0b64caba67ea01a6']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--f0122387-15d1-59c6-8451-8fbc49482799",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 64f920ce89a499ae42bf23b605568036cc8b1ea66f3f4b5d73b1e0b824aad813",
+      "pattern": "[file:hashes.'SHA-256' = '64f920ce89a499ae42bf23b605568036cc8b1ea66f3f4b5d73b1e0b824aad813']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--16b59f34-17a4-5f27-9d26-1f086c98f10f",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 1d20df2c4377c558c7f77e8eb326b924e57c0e71db5219ec1f0acb78725f6a0e",
+      "pattern": "[file:hashes.'SHA-256' = '1d20df2c4377c558c7f77e8eb326b924e57c0e71db5219ec1f0acb78725f6a0e']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--d541a50a-2df6-56f9-9d45-f875acded81f",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 4247afc44ff1c70271802776e43037dce902223040fc2373b3b08cdf2b7d7350",
+      "pattern": "[file:hashes.'SHA-256' = '4247afc44ff1c70271802776e43037dce902223040fc2373b3b08cdf2b7d7350']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--d7204ba7-19fb-5d80-a650-5616d2ecbd1e",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 364b60278448d28a04656d0ab0e5fdd5afbdabd9f014c958df5a4a09bbad6ee6",
+      "pattern": "[file:hashes.'SHA-256' = '364b60278448d28a04656d0ab0e5fdd5afbdabd9f014c958df5a4a09bbad6ee6']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Prometei.",
+      "id": "indicator--f9f4031a-9ac7-546a-b1b3-5238f734003c",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "prometei"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e01089052e1ef9a3840e9407b108c12b16319f68f357e48a82685f65fd0c9189",
+      "pattern": "[file:hashes.'SHA-256' = 'e01089052e1ef9a3840e9407b108c12b16319f68f357e48a82685f65fd0c9189']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--4c61241f-98bd-58f3-bf21-7773682ef9f1",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 7b3bb6b4adc9c89af7c1caa2d5f7a3620dfdea6448d7d2402bef974d3a57feac",
+      "pattern": "[file:hashes.'SHA-256' = '7b3bb6b4adc9c89af7c1caa2d5f7a3620dfdea6448d7d2402bef974d3a57feac']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--408d7180-2b6a-59dd-8b30-d17d81d5015b",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 42b34823ad5d3a725f76de61a512a966e5da1cbca6aef904674889bcb9718f08",
+      "pattern": "[file:hashes.'SHA-256' = '42b34823ad5d3a725f76de61a512a966e5da1cbca6aef904674889bcb9718f08']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--f59a5bc8-d5fa-5cbc-b5af-41a85d0c20a8",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 35022d00dec6c8902139c37bb990142dbd807effa6cc55e83fcdc2c462159a4e",
+      "pattern": "[file:hashes.'SHA-256' = '35022d00dec6c8902139c37bb990142dbd807effa6cc55e83fcdc2c462159a4e']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: VShell.",
+      "id": "indicator--94c520c8-2b03-5377-adbb-355962b1049b",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "vshell"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample aff2837f4fd05c9f0ab5f1e2d2d0e19730004cda61cb1bf084c16d5bdc889b6a",
+      "pattern": "[file:hashes.'SHA-256' = 'aff2837f4fd05c9f0ab5f1e2d2d0e19730004cda61cb1bf084c16d5bdc889b6a']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Amadey.",
+      "id": "indicator--0d7841ff-8aea-5d9c-b826-efb6149a4461",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "amadey"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 517144b0ddb308d799d4457e5ee86068ab59643445f947be6636d569a5c7a357",
+      "pattern": "[file:hashes.'SHA-256' = '517144b0ddb308d799d4457e5ee86068ab59643445f947be6636d569a5c7a357']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Meterpreter.",
+      "id": "indicator--8ccb8069-b290-560b-8f0c-c4d0c397962e",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "meterpreter"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e0d08b2232e062c4f3bfaf4be1579acc2a7d9ced2a760dd4b7bec4379a949cec",
+      "pattern": "[file:hashes.'SHA-256' = 'e0d08b2232e062c4f3bfaf4be1579acc2a7d9ced2a760dd4b7bec4379a949cec']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Meterpreter.",
+      "id": "indicator--e1845cbe-1897-57bb-b06e-899d283fc65a",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "meterpreter"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample f10bdf25639de7d35b21b3ec60097f9086cf616d5e1582a2798f9ba91a90f485",
+      "pattern": "[file:hashes.'SHA-256' = 'f10bdf25639de7d35b21b3ec60097f9086cf616d5e1582a2798f9ba91a90f485']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Meterpreter.",
+      "id": "indicator--99e718c7-0e8a-5aab-99d0-f03f4e81409f",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "meterpreter"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 7d87f98646f963b6e03a9254ce384f93dda911175bd933d99144ee4bbe186717",
+      "pattern": "[file:hashes.'SHA-256' = '7d87f98646f963b6e03a9254ce384f93dda911175bd933d99144ee4bbe186717']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: njrat.",
+      "id": "indicator--a2b67f11-10a5-5dd2-b51d-4ed545b457f8",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "njrat"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e036bd674f7d58645fc68097bad2bebb1f7ec91630003e0a0ce301e3684844ef",
+      "pattern": "[file:hashes.'SHA-256' = 'e036bd674f7d58645fc68097bad2bebb1f7ec91630003e0a0ce301e3684844ef']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--e7a0e2a2-205d-5e1b-b489-c5e61e0c6db9",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 7aa3e6e88b8910b3bc09f8a9479d1615f43a69454dcc9c7c3578dc37b879e35f",
+      "pattern": "[file:hashes.'SHA-256' = '7aa3e6e88b8910b3bc09f8a9479d1615f43a69454dcc9c7c3578dc37b879e35f']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--c265a6bd-143d-57fc-9c24-6174f98b8482",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample a5c04bf43a69342c3893fcb945e6f5510223ea9a4876d8ec9a112ed2fb3b0edb",
+      "pattern": "[file:hashes.'SHA-256' = 'a5c04bf43a69342c3893fcb945e6f5510223ea9a4876d8ec9a112ed2fb3b0edb']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--f9665fbd-61e9-5daa-96fa-1bdcc0176740",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample f70ed10756c4240359868c65b25a6cdf598c7fb6e3197a431fb6cbcacd562124",
+      "pattern": "[file:hashes.'SHA-256' = 'f70ed10756c4240359868c65b25a6cdf598c7fb6e3197a431fb6cbcacd562124']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--1f258fbd-ccef-5a27-a56d-dec84c262c16",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample dce5f3c415bc3b2b90f2e31498c495e6b1d4312b6eb3c2c583202628d2cd7bcd",
+      "pattern": "[file:hashes.'SHA-256' = 'dce5f3c415bc3b2b90f2e31498c495e6b1d4312b6eb3c2c583202628d2cd7bcd']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--6c826fe9-ab65-51b9-b795-ed02d6527d22",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 07918cf7691672b0afbef46f8c27bdfaa0b75ecb95157a976297ff070e3c5811",
+      "pattern": "[file:hashes.'SHA-256' = '07918cf7691672b0afbef46f8c27bdfaa0b75ecb95157a976297ff070e3c5811']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--bbb39a98-1552-5c04-be41-1949d588c237",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 6269b4044c679dd265ee19d6d166a0e6b9680dbbc0f634340742fbe017133cf8",
+      "pattern": "[file:hashes.'SHA-256' = '6269b4044c679dd265ee19d6d166a0e6b9680dbbc0f634340742fbe017133cf8']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--07f6e4a0-4805-5f1a-8adf-197d4bcde2f3",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 82a0e31b07c1c29ff41b7eeaa8501aef1e977190969e26fcf335653b6d3847cc",
+      "pattern": "[file:hashes.'SHA-256' = '82a0e31b07c1c29ff41b7eeaa8501aef1e977190969e26fcf335653b6d3847cc']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--fec8e26f-de4f-571f-9a9f-cbc29525ab84",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 0a7517602185d3980d64dee62558d19a5a8294e3a85f863a45d7372e7963756f",
+      "pattern": "[file:hashes.'SHA-256' = '0a7517602185d3980d64dee62558d19a5a8294e3a85f863a45d7372e7963756f']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--04e7843c-8959-5b98-98a1-b5a8dbd26774",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e780bef80fd31e8353b97d20b74410743e1fcdb88c6ee5e4d933f18d7161413c",
+      "pattern": "[file:hashes.'SHA-256' = 'e780bef80fd31e8353b97d20b74410743e1fcdb88c6ee5e4d933f18d7161413c']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--1b93d3ac-56fd-5d31-9e02-a21de3f0de67",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample a8f06f54c1550c0204d1b38fa10098d450178d0fe74a3c119f0d583f404fda37",
+      "pattern": "[file:hashes.'SHA-256' = 'a8f06f54c1550c0204d1b38fa10098d450178d0fe74a3c119f0d583f404fda37']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--fa360453-5f8e-5bec-b3af-bc57a57647c8",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 58497e69b28be36aac9f1d9ac4724159f8d034038261b0f0f3d410d2d4a65e23",
+      "pattern": "[file:hashes.'SHA-256' = '58497e69b28be36aac9f1d9ac4724159f8d034038261b0f0f3d410d2d4a65e23']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--3c90bb1d-27b6-5c9b-9853-278bc40298d6",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample c5c93837edd504ab41c0b05da0710ca9c1e968a30b735de48bbba96356bc09b4",
+      "pattern": "[file:hashes.'SHA-256' = 'c5c93837edd504ab41c0b05da0710ca9c1e968a30b735de48bbba96356bc09b4']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: CoinMiner.",
+      "id": "indicator--c1809b58-43a8-598d-8a69-1248eab6005d",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "coinminer"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 93c071da49e7746f0ba72472f0f51c642b70ba76fb52d1de21f3822a76d05c05",
+      "pattern": "[file:hashes.'SHA-256' = '93c071da49e7746f0ba72472f0f51c642b70ba76fb52d1de21f3822a76d05c05']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--06369d99-813e-532e-b504-8ad7c2390a35",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample c684ab8837ac89f12faa98368a373054f96305f7fd5b8c5dd16bf5c0d029cebf",
+      "pattern": "[file:hashes.'SHA-256' = 'c684ab8837ac89f12faa98368a373054f96305f7fd5b8c5dd16bf5c0d029cebf']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--0960cee4-8291-55ed-8cd1-fd1454dd0590",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 9b572d77f3c3783c873a854817266e0f454068f07b7d47d1da3c8ccad03bf84c",
+      "pattern": "[file:hashes.'SHA-256' = '9b572d77f3c3783c873a854817266e0f454068f07b7d47d1da3c8ccad03bf84c']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--7963765f-d2ae-544a-8043-e0ea2092ee2b",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e12c0a4ce676e2d81b507080e35f30b171a4d2f2c34d597d3d6c6ff1809d47c1",
+      "pattern": "[file:hashes.'SHA-256' = 'e12c0a4ce676e2d81b507080e35f30b171a4d2f2c34d597d3d6c6ff1809d47c1']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--ca219f9b-c7fa-5e15-affa-4326afdb1d25",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 4e4977f4d4f1a1ddecf03342a5ad3d7ef266c31d573cb2ca15c2b28ac95882e2",
+      "pattern": "[file:hashes.'SHA-256' = '4e4977f4d4f1a1ddecf03342a5ad3d7ef266c31d573cb2ca15c2b28ac95882e2']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--311d57f0-aebb-55d1-aacf-0fce0fdea83c",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 47802d665b08e1b6ece6f0ec821818df8a77aa061bf8a2715e70315b87f99313",
+      "pattern": "[file:hashes.'SHA-256' = '47802d665b08e1b6ece6f0ec821818df8a77aa061bf8a2715e70315b87f99313']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--7795e6a6-9eef-5aea-9490-11c6655b0a96",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 376378a4379efa02dbbacadb2d46b572b25d566e1c6d0b3ce2addf75eba14052",
+      "pattern": "[file:hashes.'SHA-256' = '376378a4379efa02dbbacadb2d46b572b25d566e1c6d0b3ce2addf75eba14052']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--0d0d5806-8b46-55d9-912f-2be91697911b",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample bfd93dbb8387e254733720df73fea87fde307db1dd432b24dcf757795db14000",
+      "pattern": "[file:hashes.'SHA-256' = 'bfd93dbb8387e254733720df73fea87fde307db1dd432b24dcf757795db14000']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--1c0897ae-f0c0-5e08-bda6-c02175f9aee9",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample d2ac3640afefe489ffb3133bb75783e9d2747ada299fe6a9c125372c4068bae9",
+      "pattern": "[file:hashes.'SHA-256' = 'd2ac3640afefe489ffb3133bb75783e9d2747ada299fe6a9c125372c4068bae9']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--cf452571-ebc7-58e1-80d0-2f2802086ce4",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 3cf4f032fd9869ad695de783c9dc05cfd6a8676730d0b43801ef994b550f0f3f",
+      "pattern": "[file:hashes.'SHA-256' = '3cf4f032fd9869ad695de783c9dc05cfd6a8676730d0b43801ef994b550f0f3f']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--44d3d3f2-6726-5821-bce7-a4601f7fdd77",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 8da6b1ecd488a2c4df528cd9aae82a8b75793c2a36da0d454e24dc21643d5013",
+      "pattern": "[file:hashes.'SHA-256' = '8da6b1ecd488a2c4df528cd9aae82a8b75793c2a36da0d454e24dc21643d5013']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--3866a193-75c5-5109-9995-0361a885ac1e",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 800c0948091a4a1951d343af03d50af1cdd70bce79746b66210274a3f786abde",
+      "pattern": "[file:hashes.'SHA-256' = '800c0948091a4a1951d343af03d50af1cdd70bce79746b66210274a3f786abde']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--268dcfee-a486-5ed0-9440-d83a11c2edd8",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 42ca467431deee06fd11c6b7be69e4d48feab7b6e52340a17f582361544750b8",
+      "pattern": "[file:hashes.'SHA-256' = '42ca467431deee06fd11c6b7be69e4d48feab7b6e52340a17f582361544750b8']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--fbea40c9-7c96-5052-870a-0849bf55b3d8",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample ac56b0a885041111674c0068f8bc90369754666013d7a55a253dd5edc855c072",
+      "pattern": "[file:hashes.'SHA-256' = 'ac56b0a885041111674c0068f8bc90369754666013d7a55a253dd5edc855c072']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--4db4bb66-9e73-523d-8933-db3b9783ee42",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample d604ba039f4dd523ff773347800a2321bc0f9bd37bea908aef374d10d3836fe8",
+      "pattern": "[file:hashes.'SHA-256' = 'd604ba039f4dd523ff773347800a2321bc0f9bd37bea908aef374d10d3836fe8']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--b029a7c8-2daa-5a98-8af3-b81c8aaa1398",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample c4af56522a1f0338764738ab62b184c787bb0282dd5bec12c4ddfef367b503ad",
+      "pattern": "[file:hashes.'SHA-256' = 'c4af56522a1f0338764738ab62b184c787bb0282dd5bec12c4ddfef367b503ad']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--773e68d2-7668-55b5-a279-b4a67547a587",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample ce4acee6666745fc1029ca0acb79842dff9bfa5dbcc6714d5c06b5006c2a9195",
+      "pattern": "[file:hashes.'SHA-256' = 'ce4acee6666745fc1029ca0acb79842dff9bfa5dbcc6714d5c06b5006c2a9195']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--9e92e7ed-531b-5a95-b5af-20f3200d64fc",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 1c64919590540af1e039fa21af49f4d31c79d2a6a8c93f334af4401360c6921c",
+      "pattern": "[file:hashes.'SHA-256' = '1c64919590540af1e039fa21af49f4d31c79d2a6a8c93f334af4401360c6921c']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: SalatStealer.",
+      "id": "indicator--c792869c-8d67-5b59-ac19-858a9e067f45",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "salatstealer"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample fe289248a97423c14a3a05777202586c85d621a8c241d65d7107a2dcf11f739a",
+      "pattern": "[file:hashes.'SHA-256' = 'fe289248a97423c14a3a05777202586c85d621a8c241d65d7107a2dcf11f739a']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--572305ce-58d1-5fa8-9015-9e44b03eda51",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 434f1dbdefba45fba4981e03698e8600eb4e54daf98e4671d82657ed843a79be",
+      "pattern": "[file:hashes.'SHA-256' = '434f1dbdefba45fba4981e03698e8600eb4e54daf98e4671d82657ed843a79be']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--945143d9-7239-566a-944b-3342c95cb8f7",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 591b3a21efc3f78f4fb01d372afe888d995ec704215d50e1a9416984cc4ac4f6",
+      "pattern": "[file:hashes.'SHA-256' = '591b3a21efc3f78f4fb01d372afe888d995ec704215d50e1a9416984cc4ac4f6']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Mirai.",
+      "id": "indicator--e3869628-d0a8-5e74-b429-b12ac0155c11",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "mirai"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample a572834c1922f61daaced4d742207852ddec92b2834e0fb1d3d8ddfb6e934e53",
+      "pattern": "[file:hashes.'SHA-256' = 'a572834c1922f61daaced4d742207852ddec92b2834e0fb1d3d8ddfb6e934e53']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--0a2565d9-3329-5f14-8f68-412d3fab20c5",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample ab4ab30c762316a14855f08be487ad33141a298be3a026f4c8c682a88542eaaf",
+      "pattern": "[file:hashes.'SHA-256' = 'ab4ab30c762316a14855f08be487ad33141a298be3a026f4c8c682a88542eaaf']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--83e8ae5a-4f43-5b95-a2a8-4a62564136fd",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e06f820b02dd8ba41c3e5f72d6745c3807a903c6f0427795e040ead7d0b09928",
+      "pattern": "[file:hashes.'SHA-256' = 'e06f820b02dd8ba41c3e5f72d6745c3807a903c6f0427795e040ead7d0b09928']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--5dbc821d-7ed4-5671-b74b-5665e7c572d4",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 301bec5a6870221c6cecfb85b38a4510d3c14498ccea22f5805558a52363f474",
+      "pattern": "[file:hashes.'SHA-256' = '301bec5a6870221c6cecfb85b38a4510d3c14498ccea22f5805558a52363f474']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--a750c21a-5a6c-55e2-9a7b-b98e525aaf6f",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 673fe5e232b8492dc9855995f911add94ea0b4ef60085e8fb56b148ee790c0d2",
+      "pattern": "[file:hashes.'SHA-256' = '673fe5e232b8492dc9855995f911add94ea0b4ef60085e8fb56b148ee790c0d2']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--67c173f4-a101-505c-a882-6cfcf05f9484",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 8540c117bf6cf1524c91664934ea6160b5b66ef32c5ebab27df04fa2840d0f26",
+      "pattern": "[file:hashes.'SHA-256' = '8540c117bf6cf1524c91664934ea6160b5b66ef32c5ebab27df04fa2840d0f26']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--883fe81c-f2e4-5d4e-aa07-b7397263487a",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 0455d7efa368fb6982cdb569cc9bacd512a22564746f0c45b1e3c7c9691c81a7",
+      "pattern": "[file:hashes.'SHA-256' = '0455d7efa368fb6982cdb569cc9bacd512a22564746f0c45b1e3c7c9691c81a7']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--ac7c3210-d504-59a3-88d3-0c7b40151e51",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample dcd2a0aeb9753137f0a6599ef45f92f2fbdfd1a7f7299ce863082d44777ca4d1",
+      "pattern": "[file:hashes.'SHA-256' = 'dcd2a0aeb9753137f0a6599ef45f92f2fbdfd1a7f7299ce863082d44777ca4d1']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--f0c85e9b-d4f7-5b15-9e18-720562a72d9f",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample aa6e16031ab398ab3180ab43844de7a8bd7343adef009a2f8259d0fdb8533770",
+      "pattern": "[file:hashes.'SHA-256' = 'aa6e16031ab398ab3180ab43844de7a8bd7343adef009a2f8259d0fdb8533770']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--76646061-18f9-51bc-b2f9-4cb4645b4fb2",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample c4d08fd4b71e74743fc759d34f07e7c695c7c75a78e4d11b7c204a3acde522eb",
+      "pattern": "[file:hashes.'SHA-256' = 'c4d08fd4b71e74743fc759d34f07e7c695c7c75a78e4d11b7c204a3acde522eb']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--d3a08c14-f9fd-56c0-90b0-30cb0b834857",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 58795603e49ab34b95f8d85d68b4335c88689a77680ad8541b02df7e27602bb8",
+      "pattern": "[file:hashes.'SHA-256' = '58795603e49ab34b95f8d85d68b4335c88689a77680ad8541b02df7e27602bb8']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--a69dc536-a3cd-581b-9adf-062897148b63",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 9aff606f6dbb72c6b899fe7cf2b84e99b4a3d58df939862a8918f98191cd086e",
+      "pattern": "[file:hashes.'SHA-256' = '9aff606f6dbb72c6b899fe7cf2b84e99b4a3d58df939862a8918f98191cd086e']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--7e6928b6-137f-5762-8025-f106f59c8cfb",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 275e0642d6dc985937e64f73fbf19fab9ca6b63a226cc3ee7259b45abb36d694",
+      "pattern": "[file:hashes.'SHA-256' = '275e0642d6dc985937e64f73fbf19fab9ca6b63a226cc3ee7259b45abb36d694']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--f58a9aeb-8ae7-5f3a-bdb4-0c21119e026f",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 1230e2cc819ba34813621e7c9cd2d5f82a87cc4345152bb98b8bcee470203f02",
+      "pattern": "[file:hashes.'SHA-256' = '1230e2cc819ba34813621e7c9cd2d5f82a87cc4345152bb98b8bcee470203f02']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--f7977c93-f2eb-5f33-ad15-cd0fcc5070d9",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 09b613d62a341e9995add647e9f62e2e0bbe7a4fb700598c980b383988b01250",
+      "pattern": "[file:hashes.'SHA-256' = '09b613d62a341e9995add647e9f62e2e0bbe7a4fb700598c980b383988b01250']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: SNOWLIGHT.",
+      "id": "indicator--d9643ff3-6e86-54e9-9c15-9a240ccb0833",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e7d8e2f1bb0522814714456fc44ffd4bcd30a114b97d2c4e2d55440dc6562224",
+      "pattern": "[file:hashes.'SHA-256' = 'e7d8e2f1bb0522814714456fc44ffd4bcd30a114b97d2c4e2d55440dc6562224']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: NanoCore.",
+      "id": "indicator--e55ecf1b-0d11-5b96-8c35-6bf7a7ca2295",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "nanocore"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample efeb41b46145c0a1f83b0572cd5aa1f648cfb2be6582a74d8cf8d0572ab705af",
+      "pattern": "[file:hashes.'SHA-256' = 'efeb41b46145c0a1f83b0572cd5aa1f648cfb2be6582a74d8cf8d0572ab705af']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--4676216c-854b-5b3a-85ab-ec8be04e78b3",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 9b543cbe28587e91e552bb4d57f76db48813e248669af772df13e7406e5b321d",
+      "pattern": "[file:hashes.'SHA-256' = '9b543cbe28587e91e552bb4d57f76db48813e248669af772df13e7406e5b321d']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Prometei.",
+      "id": "indicator--2ff918d3-ee21-577b-b09b-6b8bc11bb116",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "prometei"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 2954cd87866b8a7135f49829fbc15b87fcbae58a926433ab4f04a0b96030b49b",
+      "pattern": "[file:hashes.'SHA-256' = '2954cd87866b8a7135f49829fbc15b87fcbae58a926433ab4f04a0b96030b49b']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Prometei.",
+      "id": "indicator--90ee5d23-e625-52dd-81d5-5c104477cb84",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "prometei"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 56c123d26bc5a582664bf90a13018d5d3239921c7b084364be514df92196f2f1",
+      "pattern": "[file:hashes.'SHA-256' = '56c123d26bc5a582664bf90a13018d5d3239921c7b084364be514df92196f2f1']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--dca6606a-2fbc-5221-97c0-c4e12d7ca68c",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 2c48df529291d1effdccacb1c75fdd54d956c537fcff9661a48bb2539e8e165d",
+      "pattern": "[file:hashes.'SHA-256' = '2c48df529291d1effdccacb1c75fdd54d956c537fcff9661a48bb2539e8e165d']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--bbf44f2a-0c5b-51a9-86be-71d38768e1f1",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e4502da6a54ddf7826afe975747317302b027d04b17f96a44f3aab0bf3693f07",
+      "pattern": "[file:hashes.'SHA-256' = 'e4502da6a54ddf7826afe975747317302b027d04b17f96a44f3aab0bf3693f07']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--00880684-4bd8-51f6-9c59-64555138928e",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample baa413e0ff93543b0c6acbfd36ec2a66f2820047e0daa8067a0f8e62af673489",
+      "pattern": "[file:hashes.'SHA-256' = 'baa413e0ff93543b0c6acbfd36ec2a66f2820047e0daa8067a0f8e62af673489']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--c4e93539-813a-5fb6-b5bb-05f1acf50162",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample be9747c8de7439b287cf99b1f00f885f4678461ce1e161cf0b9896008ebf4269",
+      "pattern": "[file:hashes.'SHA-256' = 'be9747c8de7439b287cf99b1f00f885f4678461ce1e161cf0b9896008ebf4269']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--713f0b99-74a2-5139-8a6f-b162b1eb8da4",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample c9fdcd0613d03109fd987276452b02dbaed628c3cf1aeba1cd270cfd882d5eb7",
+      "pattern": "[file:hashes.'SHA-256' = 'c9fdcd0613d03109fd987276452b02dbaed628c3cf1aeba1cd270cfd882d5eb7']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Prometei.",
+      "id": "indicator--120bab12-9a55-5f93-ae1e-31d146ab2a3c",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "prometei"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 978aef72bc8fbbcc6d71d07543005841bed3fae69ac29ed6f83d5de7b81dc4e2",
+      "pattern": "[file:hashes.'SHA-256' = '978aef72bc8fbbcc6d71d07543005841bed3fae69ac29ed6f83d5de7b81dc4e2']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--bd07f77d-5d52-5cbe-bec6-66035e85dd0d",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample ce44d090ac4fea415d7b560dec145ccc76187ae9b1324a249699833e7147ddc9",
+      "pattern": "[file:hashes.'SHA-256' = 'ce44d090ac4fea415d7b560dec145ccc76187ae9b1324a249699833e7147ddc9']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--d0f2510d-ecbe-555e-bd3c-3f5df09bf42c",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 435462490099f9788666dd1f52a7387527cbdaaa35fa710bd059305e62bfd834",
+      "pattern": "[file:hashes.'SHA-256' = '435462490099f9788666dd1f52a7387527cbdaaa35fa710bd059305e62bfd834']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--0b140773-d209-5e9c-81fb-f89b30b19f45",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 2f7105e0daaa869a4b24a9b6791432580d76b61f04b1bbddd9a5ec6a44dc514d",
+      "pattern": "[file:hashes.'SHA-256' = '2f7105e0daaa869a4b24a9b6791432580d76b61f04b1bbddd9a5ec6a44dc514d']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--d63d65f9-45f5-5fa7-9da8-f21151a29099",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample fe02ebaf85c9c4d83e935697ee41727f5fbe0cece455c63518e3cf35001ba00d",
+      "pattern": "[file:hashes.'SHA-256' = 'fe02ebaf85c9c4d83e935697ee41727f5fbe0cece455c63518e3cf35001ba00d']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--a35b5ca6-40f1-50d8-9c4a-c781cfc126da",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 69426c1e56bb78eeb5b5e926999d00a5fed96bf3471807224b127f747b08b684",
+      "pattern": "[file:hashes.'SHA-256' = '69426c1e56bb78eeb5b5e926999d00a5fed96bf3471807224b127f747b08b684']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--42632094-8c57-510b-85ff-f92a34ca369f",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 35050723602d9b44ddeccb4815e7fea48bbe28c378667225ac976cc15b5f8dbc",
+      "pattern": "[file:hashes.'SHA-256' = '35050723602d9b44ddeccb4815e7fea48bbe28c378667225ac976cc15b5f8dbc']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--e018de2a-c82d-5c42-8893-67d51e903b60",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample fce67513ff650d3963db3290a762bef290299c4ee679653e6b4218099c8e96f1",
+      "pattern": "[file:hashes.'SHA-256' = 'fce67513ff650d3963db3290a762bef290299c4ee679653e6b4218099c8e96f1']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--73e661f5-ffcb-5342-ab41-bced13ee99ee",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e555fc54980b4ba057758c6471b1e83c3329bc6cf46d03a8610a7fc130d76634",
+      "pattern": "[file:hashes.'SHA-256' = 'e555fc54980b4ba057758c6471b1e83c3329bc6cf46d03a8610a7fc130d76634']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Prometei.",
+      "id": "indicator--ae6ae115-fde7-5fa8-a0a8-68fdf2693aba",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "prometei"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 44cc484488eea35cba0755e27d53dae72214005077c582888cb22c169d600f22",
+      "pattern": "[file:hashes.'SHA-256' = '44cc484488eea35cba0755e27d53dae72214005077c582888cb22c169d600f22']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--8caa642d-e1b3-5983-ac67-5f39f5ac1afb",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 9cf09bb0433236883f3d219f6881de5bd6c4033d3e9a73ccdc69f30741d7c301",
+      "pattern": "[file:hashes.'SHA-256' = '9cf09bb0433236883f3d219f6881de5bd6c4033d3e9a73ccdc69f30741d7c301']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--ac0be4ff-7e3d-55fa-86e6-22b3746c6b09",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 6de186b5b0eb62c88315ba971cab21adfb98f914d3e2a6963f5f4e7d8dda8ad1",
+      "pattern": "[file:hashes.'SHA-256' = '6de186b5b0eb62c88315ba971cab21adfb98f914d3e2a6963f5f4e7d8dda8ad1']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--461dbfc8-8ebe-5a4a-b386-0be17fc90e3b",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample b0416f54c71c9bea4d1bb1bd91a622603fac513812a7b7ee67a2b1920f7c5c2b",
+      "pattern": "[file:hashes.'SHA-256' = 'b0416f54c71c9bea4d1bb1bd91a622603fac513812a7b7ee67a2b1920f7c5c2b']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--af0ded97-5832-5261-927e-41d530544b30",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e1edba44ae5e6c8e0bdd2d35ec0c48fe2d0c100b182610e319408fd69b968c41",
+      "pattern": "[file:hashes.'SHA-256' = 'e1edba44ae5e6c8e0bdd2d35ec0c48fe2d0c100b182610e319408fd69b968c41']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--071c9aca-0c72-5400-925e-69323db06e19",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample e7487987e73322d49c9a314567dbacf0b317baf2b17ebe27aa13330e09af1157",
+      "pattern": "[file:hashes.'SHA-256' = 'e7487987e73322d49c9a314567dbacf0b317baf2b17ebe27aa13330e09af1157']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--ec9ba598-f29e-5992-93f2-9a167a662952",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 7628e1e670ee691becb575b3a99d6ae67b41393a3daec22ae8fcd437415cdb05",
+      "pattern": "[file:hashes.'SHA-256' = '7628e1e670ee691becb575b3a99d6ae67b41393a3daec22ae8fcd437415cdb05']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--3bb3d23f-fdbe-59ee-82b7-dec2dc8ff7be",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample fc945186386767d30d41687ff40c595f1110851e71d26fcbbd36e85588b393ed",
+      "pattern": "[file:hashes.'SHA-256' = 'fc945186386767d30d41687ff40c595f1110851e71d26fcbbd36e85588b393ed']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--068a0e18-59d0-5136-bd83-253ced8a6579",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 1cd1f8aa09d6277104d66b30778c20b70756cde9e03d952079cf35e7724a4f66",
+      "pattern": "[file:hashes.'SHA-256' = '1cd1f8aa09d6277104d66b30778c20b70756cde9e03d952079cf35e7724a4f66']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--474cf772-a6d3-52ff-a417-b5e709f79380",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample a96406dad850e1d2149c283918ddc63cf3d64f337fbe90a6aaaad189ae6daa56",
+      "pattern": "[file:hashes.'SHA-256' = 'a96406dad850e1d2149c283918ddc63cf3d64f337fbe90a6aaaad189ae6daa56']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: unknown.",
+      "id": "indicator--7815548c-f8b9-582a-bd36-b930efcd9bf4",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "unknown"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample 851067e36ca53d321c95e30b69e8fa5055850111c08b9880596eb4a59f4a045f",
+      "pattern": "[file:hashes.'SHA-256' = '851067e36ca53d321c95e30b69e8fa5055850111c08b9880596eb4a59f4a045f']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    },
+    {
+      "created": "2026-12-27T05:58:51Z",
+      "description": "Metadata-only file hash IOC. Reported family: Snowlight.",
+      "id": "indicator--98954e58-fadc-5d26-80ba-938d5bbda06e",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "labels": [
+        "malwarebazaar",
+        "snowlight"
+      ],
+      "modified": "2026-12-27T05:58:51Z",
+      "name": "MalwareBazaar sample ecf3458d3033c19cae69ed5498aa0a4802dbaf1fc8ee33a21b585903001f0085",
+      "pattern": "[file:hashes.'SHA-256' = 'ecf3458d3033c19cae69ed5498aa0a4802dbaf1fc8ee33a21b585903001f0085']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-27T05:58:51Z"
+    }
+  ],
+  "type": "bundle"
+}
